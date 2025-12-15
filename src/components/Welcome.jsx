@@ -100,7 +100,7 @@ const Welcome = () => {
             </h1>
 
             <div className="small-screen">
-                <p>This portfolio is designed for desktop/tabled screens
+                <p>This portfolio is designed for desktop/tablet screens
                     only.
                 </p>
             </div>
